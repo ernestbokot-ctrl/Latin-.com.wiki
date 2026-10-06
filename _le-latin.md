@@ -1,0 +1,1 @@
+Mercie de m'avoir suivis car c'était des notion élémentaire mais retrouver nous pour un leçon de seconde class 
